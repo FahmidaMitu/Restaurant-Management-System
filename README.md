@@ -237,7 +237,7 @@ ALLOWED_HOSTS=localhost,127.0.0.1
 
 ---
 
-## All Screenshots 
+## Screenshots 
 
 View all project screenshots on Google Drive:
 

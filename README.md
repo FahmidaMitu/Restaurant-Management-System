@@ -122,7 +122,7 @@ Make sure the following tools are installed on your machine:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone <https://github.com/FahmidaMitu/Restaurant-Management-System.git>
 cd Restaurant-Management-System
 ```
 
@@ -234,3 +234,19 @@ ALLOWED_HOSTS=localhost,127.0.0.1
 | `PATCH` | `/api/orders/<id>/` | Update order status (Admin / Staff) |
 | `POST` | `/api/payments/` | Process or update order payment status |
 | `GET` | `/api/admin/dashboard/` | Retrieve sales metrics and recent orders summary (Admin) |
+
+---
+
+## Screenshots
+
+View all project screenshots on Google Drive:
+
+- **Screenshots Folder:** [Click here to view DineFlow RMS Screenshots on Google Drive](<https://drive.google.com/drive/folders/1nxs0KkIaTtOgfyGR83Usi630YdH6AGvH?usp=sharing>)
+
+---
+
+## Demonstration Video
+
+Watch the full project walkthrough and live demonstration on Google Drive:
+
+- **Live Demo Video:** [Click here to watch the DineFlow RMS Demonstration Video](<https://drive.google.com/file/d/1IGmNm4p5Ng0DcS7dTQCU93Uq0RE64yMV/view?usp=sharing>)
